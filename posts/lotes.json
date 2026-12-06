@@ -1,4 +1,68 @@
 {
  "base": "https://lp.trackpath.com.br/posts/",
- "lotes": []
+ "lotes": [
+  {
+   "slug": "2026-12-06_lote3",
+   "criado": "2026-12-06",
+   "posts": [
+    {
+     "id": "20261206_1_sem-cookie",
+     "tema": "Sem cookie, sem conversão? Postback S2S",
+     "ig": {
+      "formato": "reel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/reels/20261206_1_sem-cookie.mp4"
+      ],
+      "legenda": "Seu painel depende de cookie? Ele pode estar perdendo conversão.\nNavegador bloqueia, app abre outro navegador, o FTD chega dias depois.\nO postback S2S não passa pelo navegador: a rede avisa o tracker direto, com o click_id.\nAssiste até o fim e salva pra configurar o seu.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeafiliados #afiliados #postback #cpa #trafegopago #rastreamento"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261206_1_sem-cookie.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261206_1_sem-cookie_01.png",
+      "titulo": "Sem cookie, sem conversão? Como o postback S2S resolve",
+      "texto": "Bloqueadores, abas anônimas, navegadores dentro de apps e conversões que acontecem dias depois do clique: tudo isso atrapalha o rastreamento que depende de cookie e de pixel no navegador.\n\nNo postback S2S, quem avisa a conversão é o servidor da rede, chamando a URL do tracker com o click_id que saiu no clique. O navegador do usuário não participa dessa etapa, então o registro não depende dele.\n\nO pixel continua útil como apoio. A base, para quem trabalha com CPA e FTD, é o postback.\n\n👉 Configure seu postback S2S em português: https://trackpath.com.br/afiliados?utm_source=linkedin&utm_medium=social&utm_campaign=sem-cookie\n\n#MarketingDeAfiliados #PostbackS2S #MarketingDePerformance"
+     }
+    },
+    {
+     "id": "20261206_2_teste-postback",
+     "tema": "Teste o postback antes de gastar",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261206_2_teste-postback_01.png",
+       "https://lp.trackpath.com.br/posts/20261206_2_teste-postback_02.png",
+       "https://lp.trackpath.com.br/posts/20261206_2_teste-postback_03.png",
+       "https://lp.trackpath.com.br/posts/final_escuro.png"
+      ],
+      "legenda": "Subiu campanha sem testar o postback? 😬\nCada conversão que não chega é verba sem dado.\nO teste leva 5 minutos: clique, conversão teste, postback no painel, status.\nSalva pra usar antes da próxima campanha.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeafiliados #trafegopago #postback #cpa #gestordetrafego"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261206_2_teste-postback.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261206_2_teste-postback_01.png",
+      "titulo": "Checklist: teste o postback antes de subir a campanha",
+      "texto": "Campanha no ar com postback quebrado gasta verba sem gerar dado. E o problema só aparece dias depois, quando a rede mostra conversões que o seu painel não tem.\n\nO teste leva poucos minutos: clicar no próprio link e conferir o click_id na URL, fazer uma conversão de teste, ver o postback chegar com o mesmo ID e checar se cada mudança de status também chega.\n\nSe não chegou, os suspeitos de sempre são a macro com nome errado, um redirecionamento que apaga o parâmetro ou uma URL de postback sem valor, status ou token.\n\n👉 Rastreie suas campanhas com sub1–sub5 e postback S2S: https://trackpath.com.br/lp/gestor-de-trafego?utm_source=linkedin&utm_medium=social&utm_campaign=teste-postback\n\n#GestorDeTrafego #TrafegoPago #MarketingDePerformance"
+     }
+    },
+    {
+     "id": "20261206_3_modelos-comissao",
+     "tema": "CPA, CPL, CPC ou CPM no mesmo painel",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261206_3_modelos-comissao_01.png",
+       "https://lp.trackpath.com.br/posts/20261206_3_modelos-comissao_02.png",
+       "https://lp.trackpath.com.br/posts/20261206_3_modelos-comissao_03.png",
+       "https://lp.trackpath.com.br/posts/final_escuro.png"
+      ],
+      "legenda": "Uma oferta paga CPA, a outra paga CPL? 🤔\nNo TrackPath cada campanha tem o próprio modelo: CPA, CPL, CPC ou CPM, comissão fixa ou %.\nE cada sub-afiliado entra com login próprio pra ver os números dele.\nSalva pra lembrar na hora de montar o seu programa.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeafiliados #afiliados #cpa #programadeafiliados #trafegopago"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261206_3_modelos-comissao.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261206_3_modelos-comissao_01.png",
+      "titulo": "CPA, CPL, CPC ou CPM: cada oferta no seu modelo, no mesmo painel",
+      "texto": "Programa de afiliados raramente tem uma regra só. Uma oferta paga por venda, outra por lead, outra por clique, e a comissão pode ser fixa ou percentual.\n\nNo TrackPath cada campanha define o próprio modelo (CPA, CPL, CPC ou CPM, fixo ou %), cada conversão tem status pendente, aprovada e paga, e cada sub-afiliado entra com login próprio para acompanhar os números dele. Aprovação e pagamento em massa, sem planilha, em reais e com suporte em português.\n\n👉 Veja como gerenciar seus afiliados: https://trackpath.com.br/anunciantes?utm_source=linkedin&utm_medium=social&utm_campaign=modelos-comissao\n\n#ProgramaDeAfiliados #MarketingDeAfiliados"
+     }
+    }
+   ]
+  }
+ ]
 }
