@@ -378,6 +378,17 @@ function applyLang(lang) {
   if (btn) btn.textContent = lang === 'pt' ? 'PT' : 'EN';
   try { localStorage.setItem('tp-lang', lang); } catch(e){}
   renderPlanLimits(lang);
+  formatAcValue(lang);
+}
+
+// Número do cartão do topo no formato do idioma (1.284 em pt, 1,284 em en)
+// desde o primeiro instante; antes ficava "1,284" até o primeiro tique.
+// Lê o número da própria página: roda antes de acValueEl/acCount existirem.
+function formatAcValue(lang) {
+  const el = document.getElementById('acValue');
+  if (!el) return;
+  const n = parseInt(el.textContent.replace(/[^\d]/g, ''), 10);
+  if (!isNaN(n)) el.textContent = n.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US');
 }
 
 /* ============ THEME ============ */
