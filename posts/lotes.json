@@ -132,6 +132,75 @@
      }
     }
    ]
+  },
+  {
+   "slug": "2026-12-18_lote5",
+   "criado": "2026-12-18",
+   "posts": [
+    {
+     "id": "20261218_1_sub-afiliado",
+     "tema": "Afiliado trouxe outro afiliado. E agora?",
+     "tema_visual": "claro",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261218_1_sub-afiliado_01.png",
+       "https://lp.trackpath.com.br/posts/20261218_1_sub-afiliado_02.png",
+       "https://lp.trackpath.com.br/posts/20261218_1_sub-afiliado_03.png",
+       "https://lp.trackpath.com.br/posts/final_claro.png"
+      ],
+      "legenda": "Afiliado trouxe outro afiliado pra sua rede. E agora, quem paga quem?\nCada um com login próprio pra ver os próprios resultados.\nCada um com link próprio, conversão por postback.\nRegra de comissão combinada antes do 1º clique.\nNo fechamento, cada um recebe o que trouxe.\nArrasta e salva pra organizar sua rede.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeafiliados #afiliados #redeafiliados #programadeafiliados #postback"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261218_1_sub-afiliado.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261218_1_sub-afiliado_01.png",
+      "titulo": "Sub-afiliado na rede: quem trouxe cada conversão?",
+      "texto": "Toda rede que cresce chega nesse ponto: um afiliado começa a trazer outros. Se todos divulgam o mesmo link e a conta é feita na planilha, o fechamento do mês vira discussão sobre quem trouxe o quê.\n\nO caminho é dar a cada um o que é seu: login próprio para afiliado e sub-afiliado acompanharem os próprios resultados, link próprio para a conversão chegar por postback com a origem certa e a regra de comissão (fixa ou percentual) combinada antes do primeiro clique.\n\nNo TrackPath, cada conversão passa por pendente, aprovada e paga, com aprovação e pagamento em massa. O login de afiliado está disponível a partir do plano Escala.\n\n👉 Organize os afiliados e sub-afiliados do seu programa: https://trackpath.com.br/anunciantes?utm_source=linkedin&utm_medium=social&utm_campaign=sub-afiliado\n\n#MarketingDeAfiliados #ProgramaDeAfiliados #Postback"
+     }
+    },
+    {
+     "id": "20261218_2_meta-x-tracker",
+     "tema": "O Meta contou. Seu tracker não.",
+     "tema_visual": "escuro",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261218_2_meta-x-tracker_01.png",
+       "https://lp.trackpath.com.br/posts/20261218_2_meta-x-tracker_02.png",
+       "https://lp.trackpath.com.br/posts/20261218_2_meta-x-tracker_03.png",
+       "https://lp.trackpath.com.br/posts/final_escuro.png"
+      ],
+      "legenda": "O Meta contou a conversão. Seu tracker não. Quem está errado?\nNem sempre alguém. São duas réguas.\nO Meta usa a janela de atribuição da campanha.\nO tracker conta quando o postback chega do anunciante.\nCompare clique com clique e conversão com conversão.\nSalva pra mostrar na próxima reunião com o cliente.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#trafegopago #gestordetrafego #postback #marketingdeafiliados #metaads"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261218_2_meta-x-tracker.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261218_2_meta-x-tracker_01.png",
+      "titulo": "O Meta contou. Seu tracker não. Por quê?",
+      "texto": "Toda agência já ouviu a pergunta do cliente: por que o número do Gerenciador de Anúncios não bate com o do tracker? Na maioria das vezes, não é erro. São duas réguas medindo coisas diferentes.\n\nO Meta credita conversões dentro da janela de atribuição da campanha e, em 2026, passou a separar o clique no link das outras interações com o anúncio. O tracker conta o clique no link rastreado e a conversão quando o postback chega do servidor do anunciante. Comparar os dois sem dizer qual régua é qual só gera desconfiança.\n\nNo TrackPath, cada campanha e canal tem seu link, com UTMs automáticas e sub1 a sub5, a conversão chega por postback S2S e o relatório sai por dia, campanha e canal em CSV.\n\n👉 Leve o dado certo para a reunião com o cliente: https://trackpath.com.br/agencias?utm_source=linkedin&utm_medium=social&utm_campaign=meta-x-tracker\n\n#TrafegoPago #MarketingDigital #Postback"
+     }
+    },
+    {
+     "id": "20261218_3_qr-code",
+     "tema": "QR code que diz de onde veio o clique",
+     "tema_visual": "cor",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261218_3_qr-code_01.png",
+       "https://lp.trackpath.com.br/posts/20261218_3_qr-code_02.png",
+       "https://lp.trackpath.com.br/posts/20261218_3_qr-code_03.png",
+       "https://lp.trackpath.com.br/posts/final_cor-e7f7ef.png"
+      ],
+      "legenda": "Seu QR code só abre o site? Ele pode contar mais.\nUm link com slug para cada ponto: estande, folder, vitrine.\nO QR code sai do próprio link rastreável.\nUTMs automáticas levam a origem pro relatório.\nNo fim da ação, você sabe qual ponto funcionou.\nSalva pro próximo evento.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#qrcode #marketingdigital #agenciademarketing #trafegopago #rastreamento"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261218_3_qr-code.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261218_3_qr-code_01.png",
+      "titulo": "QR code que diz de onde veio o clique",
+      "texto": "Evento, ponto de venda e material impresso costumam ficar fora do relatório: o QR code abre o site e ninguém sabe qual peça trouxe o clique.\n\nA saída é simples: um ponto, um link, um QR code. No TrackPath, cada link tem slug próprio, QR code gerado a partir dele e UTMs automáticas. O estande, o folder e a vitrine viram canais separados no mesmo painel.\n\nDepois da ação, o relatório mostra os cliques por dia, campanha e canal, com CSV para enviar ao cliente.\n\n👉 Rastreie as ações offline dos seus clientes: https://trackpath.com.br/agencias?utm_source=linkedin&utm_medium=social&utm_campaign=qr-code\n\n#MarketingDigital #Agencias #QRCode"
+     }
+    }
+   ]
   }
  ]
 }
