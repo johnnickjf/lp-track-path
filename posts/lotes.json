@@ -201,6 +201,73 @@
      }
     }
    ]
+  },
+  {
+   "slug": "2026-12-25_lote6",
+   "criado": "2026-12-25",
+   "posts": [
+    {
+     "id": "20261225_1_dois-afiliados",
+     "tema": "Dois afiliados, uma venda: quem leva?",
+     "tema_visual": "escuro",
+     "ig": {
+      "formato": "reel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/reels/20261225_1_dois-afiliados.mp4"
+      ],
+      "legenda": "Dois afiliados, uma venda. Quem leva a comissão?\nSe a regra não foi combinada antes, vira discussão no fechamento.\nEscreva qual clique vale e por quanto tempo.\nDepois, dê um link próprio pra cada afiliado.\nA conversão volta por postback com o código do clique.\nAssiste e salva pra revisar o regulamento do seu programa.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeafiliados #programadeafiliados #afiliados #postback #redeafiliados",
+      "voz": "Jade"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261225_1_dois-afiliados.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261225_1_dois-afiliados_01.png",
+      "titulo": "Dois afiliados, uma venda: quem leva a comissão?",
+      "texto": "O cliente clicou no link de um afiliado na segunda e no de outro na quinta. Comprou na sexta. Se o regulamento não diz qual clique vale, a decisão acontece no fechamento, com dois parceiros esperando a mesma comissão.\n\nTrês regras resolvem a maior parte dos casos, desde que escritas antes do primeiro clique: qual clique vale, por quantos dias a venda ainda conta e o que anula a comissão.\n\nNo TrackPath, cada afiliado divulga o próprio link e a conversão volta por postback S2S com o ID do clique. Você vê de quem ela veio antes de aprovar e pagar.\n\n👉 Organize a atribuição do seu programa: https://trackpath.com.br/anunciantes?utm_source=linkedin&utm_medium=social&utm_campaign=dois-afiliados\n\n#ProgramaDeAfiliados #MarketingDeAfiliados #Atribuicao"
+     }
+    },
+    {
+     "id": "20261225_2_trocar-tracker",
+     "tema": "Trocar de tracker sem parar a campanha",
+     "tema_visual": "claro",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261225_2_trocar-tracker_01.png",
+       "https://lp.trackpath.com.br/posts/20261225_2_trocar-tracker_02.png",
+       "https://lp.trackpath.com.br/posts/20261225_2_trocar-tracker_03.png",
+       "https://lp.trackpath.com.br/posts/final_claro.png"
+      ],
+      "legenda": "Quer trocar de tracker, mas tem medo de parar a campanha?\nNão precisa virar tudo no mesmo dia.\nListe o que está no ar e recrie com os mesmos nomes.\nTeste o postback antes do tráfego real.\nVire uma campanha por vez, começando pela menor.\nSalva pra usar no dia da migração.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeafiliados #afiliados #postback #trafegopago #agenciadigital"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261225_2_trocar-tracker.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261225_2_trocar-tracker_01.png",
+      "titulo": "Como trocar de tracker sem parar a campanha",
+      "texto": "Muita rede e agência continua num tracker que não atende mais por um motivo só: medo de perder conversão no meio da troca. O risco existe quando tudo muda no mesmo dia.\n\nO caminho mais seguro é por etapas: listar campanhas, canais, links e afiliados ativos, recriar com os mesmos nomes, testar o postback com uma conversão e virar uma campanha por vez, começando pela menor. O tracker antigo só sai quando os números dos dois lados batem.\n\nNo TrackPath, dá para montar campanhas, canais e links, validar o postback S2S e comparar o relatório em CSV com o do sistema atual durante o teste de 7 dias, sem cartão.\n\n👉 Planeje a migração da sua operação: https://trackpath.com.br/agencias?utm_source=linkedin&utm_medium=social&utm_campaign=trocar-tracker\n\n#MarketingDeAfiliados #Agencias #Postback"
+     }
+    },
+    {
+     "id": "20261225_3_creators",
+     "tema": "10 creators, uma campanha: quem trouxe?",
+     "tema_visual": "cor",
+     "ig": {
+      "formato": "carrossel",
+      "midia": [
+       "https://lp.trackpath.com.br/posts/20261225_3_creators_01.png",
+       "https://lp.trackpath.com.br/posts/20261225_3_creators_02.png",
+       "https://lp.trackpath.com.br/posts/20261225_3_creators_03.png",
+       "https://lp.trackpath.com.br/posts/final_cor-eef1f5.png"
+      ],
+      "legenda": "10 creators na mesma campanha. Quem trouxe resultado?\nCurtida não responde isso pro cliente.\nCrie um canal e um link próprio pra cada creator.\nCom o postback da marca, a conversão entra no canal certo.\nNo fim, você mostra cliques, conversões e comissão de cada um.\nSalva pra próxima campanha com influenciador.\nTeste o TrackPath 7 dias grátis, link na bio.\n\n#marketingdeinfluencia #agenciadigital #marketingdeafiliados #creators #postback"
+     },
+     "li": {
+      "pdf": "https://lp.trackpath.com.br/posts/20261225_3_creators.pdf",
+      "thumb": "https://lp.trackpath.com.br/posts/20261225_3_creators_01.png",
+      "titulo": "10 creators, uma campanha: quem trouxe resultado?",
+      "texto": "Campanha com vários creators costuma terminar com um relatório de alcance e uma pergunta do cliente sem resposta: quem trouxe resultado?\n\nA resposta começa na montagem. Uma campanha, um canal por creator e um link próprio para cada um, com slug e UTMs automáticas. Quando a marca envia a conversão por postback S2S, pixel ou Smart Tag, ela entra no canal de quem gerou o clique.\n\nNo TrackPath, o relatório mostra cliques, conversões por status e comissão, fixa ou percentual, por dia, campanha e canal, com exportação em CSV para enviar ao cliente.\n\n👉 Veja como funciona para agências: https://trackpath.com.br/agencias?utm_source=linkedin&utm_medium=social&utm_campaign=creators\n\n#MarketingDeInfluencia #Agencias #MarketingDeAfiliados"
+     }
+    }
+   ]
   }
  ]
 }
